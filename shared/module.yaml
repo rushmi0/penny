@@ -12,9 +12,23 @@ dependencies:
   - $compose.hotReload.runtimeApi
   - $libs.androidx.lifecycle.viewmodel.compose
   - $libs.androidx.lifecycle.runtime.compose
+  - $libs.jetbrains.navigation3.ui
+  - $libs.jetbrains.lifecycle.viewmodel.nav3
+  - $libs.kotlinx.serialization.json
+  - $libs.sqldelight.runtime
 
 dependencies@android:
   - $compose.uiTooling
+  - $libs.sqldelight.android.driver
+
+dependencies@jvm:
+  - $libs.sqldelight.sqlite.driver
+
+dependencies@iosArm64:
+  - $libs.sqldelight.native.driver
+
+dependencies@iosSimulatorArm64:
+  - $libs.sqldelight.native.driver
 
 settings:
   compose:
